@@ -1,10 +1,10 @@
 # dsh-cua-linux
 
-Linux Computer Use for DeepSeek Harness, aligned with the official `@deepseek-ai/dsh-cua-macos` provider and backed by the `computer-use-linux` runtime. It registers the shared `cua` and `cua_run_code` tools with per-application consent, accessibility observations, screenshots, and desktop input.
+Linux Computer Use for DeepSeek Harness, aligned with the official `@deepseek-ai/dsh-cua-macos` provider and backed by the [computer-use-linux](https://github.com/agent-sh/computer-use-linux) runtime. It registers the shared `cua` and `cua_run_code` tools with per-application consent, accessibility observations, screenshots, and desktop input.
 
 ## Requirements
 
-- Linux with the `computer-use-linux` executable on `PATH`, or set the `cua-linux` row's `helperPath` to its absolute path.
+- Linux with [computer-use-linux](https://github.com/agent-sh/computer-use-linux) installed and its executable on `PATH`, or set the `cua-linux` row's `helperPath` to its absolute path. Download a binary from the [releases page](https://github.com/agent-sh/computer-use-linux/releases) or run `npm install -g @avifen/computer-use-linux`.
 - A desktop that the installed `computer-use-linux` supports for the operations you need. Window screenshots and coordinate input need compositor window geometry; without it, `computer-use-linux` returns an error instead of guessing coordinates.
 
 ## Usage

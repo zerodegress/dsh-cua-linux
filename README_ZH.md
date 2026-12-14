@@ -1,10 +1,10 @@
 # dsh-cua-linux
 
-DeepSeek Harness 的 Linux 自动电脑操作插件，对齐官方 `@deepseek-ai/dsh-cua-macos` 提供方，底层使用 `computer-use-linux` 运行时。它注册共享的 `cua` 与 `cua_run_code` 工具，提供按应用授权、无障碍树观察、截图和桌面输入。
+DeepSeek Harness 的 Linux 自动电脑操作插件，对齐官方 `@deepseek-ai/dsh-cua-macos` 提供方，底层使用 [computer-use-linux](https://github.com/agent-sh/computer-use-linux) 运行时。它注册共享的 `cua` 与 `cua_run_code` 工具，提供按应用授权、无障碍树观察、截图和桌面输入。
 
 ## 依赖
 
-- Linux，且 `computer-use-linux` 可执行文件位于 `PATH` 中，或者把 `cua-linux` 行的 `helperPath` 设为其绝对路径。
+- Linux，且已安装 [computer-use-linux](https://github.com/agent-sh/computer-use-linux) 并让可执行文件位于 `PATH` 中，或者把 `cua-linux` 行的 `helperPath` 设为其绝对路径。可从 [Releases 页面](https://github.com/agent-sh/computer-use-linux/releases)下载二进制，或运行 `npm install -g @avifen/computer-use-linux`。
 - 桌面环境需被所安装的 `computer-use-linux` 支持到任务所需的能力。窗口截图和坐标输入依赖合成器提供窗口几何信息；缺失时 `computer-use-linux` 会返回错误，而不会猜测坐标。
 
 ## 用法
