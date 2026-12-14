@@ -136,7 +136,9 @@ test('element operations use the AT-SPI object reference and validate snapshots'
   const clicked = await session.click({ appHandle, windowId: '77', snapshotId: state.snapshotId, elementId: 'e1' })
   assert.equal(clicked.dispatched, true)
   const clickCall = calls.find(call => call.name === 'click')
-  assert.equal(clickCall.args.element_identifier, ':1.2/button1')
+  assert.equal(clickCall.args.element_identifier, undefined)
+  assert.equal(clickCall.args.snapshot_id, state.snapshotId)
+  assert.equal(clickCall.args.element_index, 1)
   assert.equal(clickCall.args.window_id, 77)
   assert.equal(clickCall.args.button, 'left')
 
@@ -145,6 +147,7 @@ test('element operations use the AT-SPI object reference and validate snapshots'
   assert.equal(performed.dispatched, true)
   const actionCall = calls.find(call => call.name === 'perform_action')
   assert.equal(actionCall.args.action, 'click')
+  assert.equal(actionCall.args.element_identifier, ':1.2/button1')
 
   await assert.rejects(() => session.click({ appHandle, windowId: '77', snapshotId: 'bad', elementId: 'e1' }), error => error.code === 'STALE_SNAPSHOT')
   await assert.rejects(() => session.performAction({ appHandle, snapshotId: state.snapshotId, elementId: 'e1', action: 'click', argument: 3 }), error => error.code === 'ACTION_ARGUMENT_UNSUPPORTED')
