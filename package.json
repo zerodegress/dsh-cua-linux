@@ -1,5 +1,5 @@
 {
-  "name": "dsh-cua-linux",
+  "name": "@zerodegress/dsh-cua-linux",
   "version": "0.1.0",
   "private": true,
   "description": "Linux Computer Use for DeepSeek Harness, backed by computer-use-linux.",

@@ -1,4 +1,4 @@
-# dsh-cua-linux
+# @zerodegress/dsh-cua-linux
 
 Linux Computer Use for DeepSeek Harness, aligned with the official `@deepseek-ai/dsh-cua-macos` provider and backed by the [computer-use-linux](https://github.com/agent-sh/computer-use-linux) runtime. It registers the shared `cua` and `cua_run_code` tools with per-application consent, accessibility observations, screenshots, and desktop input.
 

@@ -12,4 +12,4 @@ All notable changes to this project are documented in this file.
 
 ### Changed
 
-- Renamed the package to `dsh-cua-linux`.
+- Renamed the package to `@zerodegress/dsh-cua-linux`.

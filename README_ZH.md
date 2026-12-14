@@ -1,4 +1,4 @@
-# dsh-cua-linux
+# @zerodegress/dsh-cua-linux
 
 DeepSeek Harness 的 Linux 自动电脑操作插件，对齐官方 `@deepseek-ai/dsh-cua-macos` 提供方，底层使用 [computer-use-linux](https://github.com/agent-sh/computer-use-linux) 运行时。它注册共享的 `cua` 与 `cua_run_code` 工具，提供按应用授权、无障碍树观察、截图和桌面输入。
 
