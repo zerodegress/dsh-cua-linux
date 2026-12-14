@@ -4,7 +4,7 @@ DeepSeek Harness 的 Linux 自动电脑操作插件，对齐官方 `@deepseek-ai
 
 ## 依赖
 
-- Linux，且已安装 [computer-use-linux](https://github.com/agent-sh/computer-use-linux) 并让可执行文件位于 `PATH` 中，或者把 `cua-linux` 行的 `helperPath` 设为其绝对路径。可从 [Releases 页面](https://github.com/agent-sh/computer-use-linux/releases)下载二进制，或运行 `npm install -g @avifen/computer-use-linux`。
+- Linux，且已安装 [computer-use-linux](https://github.com/agent-sh/computer-use-linux) 并让可执行文件位于 `PATH` 中，或者用环境变量 `DSH_COMPUTER_USE_LINUX_BIN` 或 `cua-linux` 行的 `helperPath` 指定其绝对路径。可从 [Releases 页面](https://github.com/agent-sh/computer-use-linux/releases)下载二进制，或运行 `npm install -g @avifen/computer-use-linux`。
 - 桌面环境需被所安装的 `computer-use-linux` 支持到任务所需的能力。窗口截图和坐标输入依赖合成器提供窗口几何信息；缺失时 `computer-use-linux` 会返回错误，而不会猜测坐标。
 
 ## 用法

@@ -4,7 +4,7 @@ Linux Computer Use for DeepSeek Harness, aligned with the official `@deepseek-ai
 
 ## Requirements
 
-- Linux with [computer-use-linux](https://github.com/agent-sh/computer-use-linux) installed and its executable on `PATH`, or set the `cua-linux` row's `helperPath` to its absolute path. Download a binary from the [releases page](https://github.com/agent-sh/computer-use-linux/releases) or run `npm install -g @avifen/computer-use-linux`.
+- Linux with [computer-use-linux](https://github.com/agent-sh/computer-use-linux) installed and its executable on `PATH`, or set `DSH_COMPUTER_USE_LINUX_BIN` or the `cua-linux` row's `helperPath` to its absolute path. Download a binary from the [releases page](https://github.com/agent-sh/computer-use-linux/releases) or run `npm install -g @avifen/computer-use-linux`.
 - A desktop that the installed `computer-use-linux` supports for the operations you need. Window screenshots and coordinate input need compositor window geometry; without it, `computer-use-linux` returns an error instead of guessing coordinates.
 
 ## Usage
